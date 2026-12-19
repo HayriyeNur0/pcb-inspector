@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+
+data/
+runs/
+
+.idea/
+.vscode/
+.DS_Store
